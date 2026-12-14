@@ -1,12 +1,12 @@
 {
   "name": "Alpine Linux Python 3",
-  "build": {
-    "dockerfile": "./Containerfile"
-  },
-  "postStartCommand": "uv python install && uv sync",
+  "image": "mcr.microsoft.com/devcontainers/base:alpine",
+  "onCreateCommand": "sudo apk add --no-cache uv",
+  "postStartCommand": "uv python install",
   "customizations": {
     "vscode": {
       "extensions": [
+        "editorconfig.editorconfig",
         "github.vscode-github-actions",
         "ms-azuretools.vscode-containers",
         "ms-python.python",
