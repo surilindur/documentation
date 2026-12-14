@@ -1,0 +1,24 @@
+{
+  "name": "Alpine Linux Python 3",
+  "image": "mcr.microsoft.com/devcontainers/base:alpine",
+  "onCreateCommand": "sudo apk add --no-cache uv",
+  "postStartCommand": "uv python install",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "editorconfig.editorconfig",
+        "github.vscode-github-actions",
+        "ms-azuretools.vscode-containers",
+        "ms-python.python",
+        "rdfox.rdfox-rdf"
+      ],
+      "settings": {
+        "editor.formatOnSave": true,
+        "editor.rulers": [
+          80
+        ],
+        "python.analysis.typeCheckingMode": "strict"
+      }
+    }
+  }
+}

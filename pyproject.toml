@@ -1,0 +1,9 @@
+[project]
+name = "idsm-documentation"
+version = "0.1.0"
+description = "Integrated Database of Small Molecules Documentation (IDSM) Documentation"
+requires-python = ">=3.14"
+readme = "README.md"
+dependencies = [
+  "zensical>=0.1.4",
+]
