@@ -32,7 +32,7 @@ After opening the repository in the container, install the dependencies:
 uv sync --locked
 ```
 
-The documentation is made with [zensical](),
+The documentation is made with [zensical](https://github.com/zensical/zensical),
 and can be previewed after installation with:
 
 ```bash
