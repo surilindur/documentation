@@ -5,5 +5,5 @@ description = "Integrated Database of Small Molecules Documentation (IDSM) Docum
 requires-python = ">=3.14"
 readme = "README.md"
 dependencies = [
-    "zensical>=0.1.4",
+  "zensical>=0.1.4",
 ]

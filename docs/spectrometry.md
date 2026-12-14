@@ -322,7 +322,7 @@ SELECT ?COMPOUND ?SCORE WHERE
           210:100 212:2"""^^ms:spectrum AS ?MSQUERY)
 
   # select all spectra and corresponding input compounds
-  ?EXPERIMENT sio:SIO_000230 ?COMPOUND. # has input 
+  ?EXPERIMENT sio:SIO_000230 ?COMPOUND. # has input
   ?EXPERIMENT sio:SIO_000229 ?SPECTRUM. # has output
   ?SPECTRUM sio:SIO_000300 ?MSVALUE. # has value
 
@@ -344,7 +344,7 @@ PREFIX sio: <http://semanticscience.org/resource/>
 PREFIX sachem: <http://bioinfo.uochb.cas.cz/rdf/v1.0/sachem#>
 
 # select spectra of compounds that contain a given substructure
-SELECT ?COMPOUND ?SPECTRUM ?MSVALUE WHERE 
+SELECT ?COMPOUND ?SPECTRUM ?MSVALUE WHERE
 {
   # search for compounds containing the substructure
   ?COMPOUND sachem:substructureSearch [
@@ -352,7 +352,7 @@ SELECT ?COMPOUND ?SPECTRUM ?MSVALUE WHERE
       sachem:tautomerMode sachem:inchiTautomers ].
 
   # select mass spectra of the compounds found
-  ?EXPERIMENT sio:SIO_000230 ?COMPOUND. # has input 
+  ?EXPERIMENT sio:SIO_000230 ?COMPOUND. # has input
   ?EXPERIMENT sio:SIO_000229 ?SPECTRUM. # has output
   ?SPECTRUM sio:SIO_000300 ?MSVALUE. # has value
 }
@@ -371,12 +371,12 @@ PREFIX vocab: <http://rdf.ncbi.nlm.nih.gov/pubchem/vocabulary#>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 
 # select spectra of compounds that tested positive against a given target
-SELECT DISTINCT ?COMPOUND ?SPECTRUM ?MSVALUE WHERE 
+SELECT DISTINCT ?COMPOUND ?SPECTRUM ?MSVALUE WHERE
 {
   # select mass spectra of compounds
-  ?EXPERIMENT sio:SIO_000230 ?COMPOUND. # has input 
+  ?EXPERIMENT sio:SIO_000230 ?COMPOUND. # has input
   ?EXPERIMENT sio:SIO_000229 ?SPECTRUM. # has output
-  ?SPECTRUM sio:SIO_000300 ?MSVALUE. # has value  
+  ?SPECTRUM sio:SIO_000300 ?MSVALUE. # has value
 
   # select pubchem equivalents of the compounds
   ?COMPOUND skos:closeMatch ?PUBCHEM_COMPOUND.
@@ -473,7 +473,7 @@ SELECT ?COMPOUND ?SPECTRUM WHERE
   ?CHEBI chebi:inchi ?INCHI.
 
   # select all spectra and corresponding input compounds
-  ?EXPERIMENT sio:SIO_000230 ?COMPOUND. # has input 
+  ?EXPERIMENT sio:SIO_000230 ?COMPOUND. # has input
   ?EXPERIMENT sio:SIO_000229 ?SPECTRUM. # has output
   ?SPECTRUM sio:SIO_000300 ?MSVALUE. # has value
 
